@@ -1,0 +1,11 @@
+name = "ir-worker"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "af9be453e8794962a05c8efe1059a5d0"
+
+[vars]
+FEED_URL = "https://webapi.yanoshin.jp/webapi/tdnet/list/recent.rss"
+
